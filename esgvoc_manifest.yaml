@@ -2,9 +2,9 @@ schema_version: '1'
 project:
   id: cmip6plus
   name: CMIP6Plus Controlled Vocabulary
-cv_version: 2.3.2
-universe_version: 3.4.2
+cv_version: 2.3.3
+universe_version: 3.4.12
 esgvoc:
   min_version: 7.1.0
 release_notes: |
-  - data_specs_version: 1 added
+  - source_id: 2 added
