@@ -3777,6 +3777,216 @@
                 "none"
             ],
             "tier": 1
+        },
+        "tipmip-ocn-p1t2-Aa": {
+            "activity_id": [
+                "TIPMIP"
+            ],
+            "additional_allowed_model_components": [
+                "AER",
+                "BGC",
+                "CHEM",
+                "ISM"
+            ],
+            "description": "Ramp-up run with increasing CO2 emissions leading to a warming of ~2K/century with increasing freshwater release from 0 to 0.1 Sv in ~100 yrs.",
+            "end": "",
+            "experiment": "Ramp-up around Greenland",
+            "experiment_id": "tipmip-ocn-p1t2-Aa",
+            "min_number_yrs_per_sim": 100,
+            "parent_activity_id": [
+                "TIPMIP"
+            ],
+            "parent_experiment_id": [
+                "esm-piControl"
+            ],
+            "required_model_components": [
+                "AOGCM"
+            ],
+            "start": "",
+            "sub_experiment_id": [
+                "none"
+            ],
+            "tier": 2
+        },
+        "tipmip-ocn-p1t2-Ab": {
+            "activity_id": [
+                "TIPMIP"
+            ],
+            "additional_allowed_model_components": [
+                "AER",
+                "BGC",
+                "CHEM",
+                "ISM"
+            ],
+            "description": "Zero emission run starting directly after Aa with freshwater release kept at 0.1 Sv.",
+            "end": "",
+            "experiment": "Constant around Greenland",
+            "experiment_id": "tipmip-ocn-p1t2-Ab",
+            "min_number_yrs_per_sim": 250,
+            "parent_activity_id": [
+                "TIPMIP"
+            ],
+            "parent_experiment_id": [
+                "tipmip-ocn-p1t2-Aa"
+            ],
+            "required_model_components": [
+                "AOGCM"
+            ],
+            "start": "",
+            "sub_experiment_id": [
+                "none"
+            ],
+            "tier": 2
+        },
+        "tipmip-ocn-p1t2-Ac": {
+            "activity_id": [
+                "TIPMIP"
+            ],
+            "additional_allowed_model_components": [
+                "AER",
+                "BGC",
+                "CHEM",
+                "ISM"
+            ],
+            "description": "Ramp-down with decreasing CO2 emissions leading to a cooling of ~2K/century with decreasing freshwater release from 0.1 to 0 Sv over ~100 years.",
+            "end": "",
+            "experiment": "Ramp-down around Greenland",
+            "experiment_id": "tipmip-ocn-p1t2-Ac",
+            "min_number_yrs_per_sim": 100,
+            "parent_activity_id": [
+                "TIPMIP"
+            ],
+            "parent_experiment_id": [
+                "tipmip-ocn-p1t2-Ab"
+            ],
+            "required_model_components": [
+                "AOGCM"
+            ],
+            "start": "",
+            "sub_experiment_id": [
+                "none"
+            ],
+            "tier": 2
+        },
+        "tipmip-ocn-p1t2-Ad": {
+            "activity_id": [
+                "TIPMIP"
+            ],
+            "additional_allowed_model_components": [
+                "AER",
+                "BGC",
+                "CHEM",
+                "ISM"
+            ],
+            "description": "Zero emission run starting directly after Ac, with no freshwater release.",
+            "end": "",
+            "experiment": "No freshwater release",
+            "experiment_id": "tipmip-ocn-p1t2-Ad",
+            "min_number_yrs_per_sim": 100,
+            "parent_activity_id": [
+                "TIPMIP"
+            ],
+            "parent_experiment_id": [
+                "tipmip-ocn-p1t2-Ac"
+            ],
+            "required_model_components": [
+                "AOGCM"
+            ],
+            "start": "",
+            "sub_experiment_id": [
+                "none"
+            ],
+            "tier": 2
+        },
+        "tipmip-ocn-p1t2-Da": {
+            "activity_id": [
+                "TIPMIP"
+            ],
+            "additional_allowed_model_components": [
+                "AER",
+                "BGC",
+                "CHEM",
+                "ISM"
+            ],
+            "description": "Ramp-up to 0.6 Sv in 50 years corresponding to the same amount of freshwater as 50 years of NaHosMIP u03hos.",
+            "end": "",
+            "experiment": "Uniform hosing in the Labrador Sea.",
+            "experiment_id": "tipmip-ocn-p1t2-Da",
+            "min_number_yrs_per_sim": 50,
+            "parent_activity_id": [
+                "TIPMIP"
+            ],
+            "parent_experiment_id": [
+                "esm-piControl"
+            ],
+            "required_model_components": [
+                "AOGCM"
+            ],
+            "start": "",
+            "sub_experiment_id": [
+                "none"
+            ],
+            "tier": 2
+        },
+        "tipmip-ocn-p1t2-Db": {
+            "activity_id": [
+                "TIPMIP"
+            ],
+            "additional_allowed_model_components": [
+                "AER",
+                "BGC",
+                "CHEM",
+                "ISM"
+            ],
+            "description": "Ramp-down from 0.6 Sv to 0.0 Sv in 50 years starting from Da.",
+            "end": "",
+            "experiment": "Uniform hosing in the Labrador Sea.",
+            "experiment_id": "tipmip-ocn-p1t2-Db",
+            "min_number_yrs_per_sim": 50,
+            "parent_activity_id": [
+                "TIPMIP"
+            ],
+            "parent_experiment_id": [
+                "tipmip-ocn-p1t2-Da"
+            ],
+            "required_model_components": [
+                "AOGCM"
+            ],
+            "start": "",
+            "sub_experiment_id": [
+                "none"
+            ],
+            "tier": 2
+        },
+        "tipmip-ocn-p1t2-Dc": {
+            "activity_id": [
+                "TIPMIP"
+            ],
+            "additional_allowed_model_components": [
+                "AER",
+                "BGC",
+                "CHEM",
+                "ISM"
+            ],
+            "description": "0 Sv freshwater branching from the ramp-down hosing in Db.",
+            "end": "",
+            "experiment": "No hosing in the Labrador Sea.",
+            "experiment_id": "tipmip-ocn-p1t2-Dc",
+            "min_number_yrs_per_sim": 100,
+            "parent_activity_id": [
+                "TIPMIP"
+            ],
+            "parent_experiment_id": [
+                "tipmip-ocn-p1t2-Db"
+            ],
+            "required_model_components": [
+                "AOGCM"
+            ],
+            "start": "",
+            "sub_experiment_id": [
+                "none"
+            ],
+            "tier": 2
         }
     }
 }
